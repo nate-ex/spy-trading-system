@@ -1,0 +1,17 @@
+{
+  "name": "example",
+  "horizon": 5,
+  "touch_bps": 10.0,
+  "min_prob": 0.3,
+  "min_abs_z": 1.0,
+  "direction": "signal",
+  "start": "10:00",
+  "last_entry": "15:30",
+  "flat_by": "15:55",
+  "max_hold_min": 5,
+  "target_bps": 20.0,
+  "stop_bps": 15.0,
+  "size": 0.25,
+  "max_exposure": 1.0,
+  "cost_bps": 1.0
+}
