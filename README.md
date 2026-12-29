@@ -1,7 +1,7 @@
 # SPY intraday trading system
 
-Probability models for how far SPY moves in the next few minutes, an
-event-driven backtester, and an Alpaca execution loop. The backtest and the
+Probability models for how far SPY moves in the next few minutes, a
+bar-by-bar backtester, and an Alpaca execution loop. The backtest and the
 live loop make decisions with the same object, and a test replays a full day
 through both and checks that every trade matches.
 
@@ -107,6 +107,6 @@ process appends to it. Values older than two minutes are ignored.
 - Shortened trading days are not detected. The live loop assumes a 4:00 p.m. close.
 
 The validation methods are studied in
-[NYSE-Imbalance-Research](https://github.com/nate-ex/NYSE-Imbalance-Research).
+[backtest-false-discoveries](https://github.com/nate-ex/backtest-false-discoveries).
 
 Developed by Nathan Exelbirt.
