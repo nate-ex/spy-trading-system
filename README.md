@@ -107,6 +107,6 @@ process appends to it. Values older than two minutes are ignored.
 - Shortened trading days are not detected. The live loop assumes a 4:00 p.m. close.
 
 The validation methods are studied in
-[backtest-false-discoveries](https://github.com/nate-ex/backtest-false-discoveries).
+[NYSE-Imbalance-Research](https://github.com/nate-ex/NYSE-Imbalance-Research).
 
 Developed by Nathan Exelbirt.
